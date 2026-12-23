@@ -1,0 +1,49 @@
+
+name: Update Daily News
+
+on:
+  schedule:
+    # 7:00 AM Singapore time (UTC+8)
+    # 11:00 PM UTC on the previous day
+    - cron: "0 23 * * *"
+
+  # Allow manual execution from GitHub
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest news
+        run: python fetch_news.py
+
+      - name: Commit updated news.json
+        run: |
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add news.json
+
+          if git diff --cached --quiet; then
+            echo "No news changes to commit."
+          else
+            git commit -m "Update daily news"
+            git push
+          fi
