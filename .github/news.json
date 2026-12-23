@@ -1,0 +1,23 @@
+
+{
+  "generated_at": "2026-12-23T07:00:00+00:00",
+  "total_articles": 2,
+  "articles": [
+    {
+      "title": "Example Technology Headline",
+      "summary": "This is an example news summary. It will be replaced when the Python script fetches the latest RSS feeds.",
+      "link": "https://www.bbc.com/news",
+      "source": "BBC Technology",
+      "category": "Technology",
+      "published": "2026-12-23T06:00:00+00:00"
+    },
+    {
+      "title": "Example Singapore Headline",
+      "summary": "This is another example article demonstrating how your news cards will appear.",
+      "link": "https://www.channelnewsasia.com/",
+      "source": "CNA Singapore",
+      "category": "Singapore",
+      "published": "2026-12-23T05:00:00+00:00"
+    }
+  ]
+}
