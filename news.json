@@ -1,14 +1,22 @@
 {
-  "generated_at": "2026-12-23T08:21:09.675183+00:00",
+  "generated_at": "2026-12-23T08:27:49.335118+00:00",
   "total_articles": 15,
   "articles": [
     {
-      "title": "COE premiums close mostly lower in last bidding exercise of the year",
-      "summary": "Premiums for larger and more powerful cars in Category B fell to S$90,001 from S$128,989.",
+      "title": "Singapore steps up border health measures for MERS after cases in China’s Xinjiang region",
+      "summary": "No cases have been reported locally, said the Communicable Diseases Agency.",
+      "link": "https://www.channelnewsasia.com/singapore/cda-singapore-mers-china-6733796",
+      "source": "CNA Singapore",
+      "category": "Singapore",
+      "published": "2026-12-23T08:20:00+00:00"
+    },
+    {
+      "title": "COE premiums fall in final bidding exercise of 2026; Category B plunges 30% to S$90,001",
+      "summary": "Premiums for Category A cars closed at S$115,001, down more than 10 per cent from S$128,790.",
       "link": "https://www.channelnewsasia.com/singapore/coe-premiums-bidding-dec-23-6733026",
       "source": "CNA Singapore",
       "category": "Singapore",
-      "published": "2026-12-23T08:08:28+00:00"
+      "published": "2026-12-23T08:08:00+00:00"
     },
     {
       "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
@@ -113,14 +121,6 @@
       "source": "CNA Singapore",
       "category": "Singapore",
       "published": "2026-12-23T01:05:00+00:00"
-    },
-    {
-      "title": "Why TV prices are beating inflation",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "Technology",
-      "published": "2026-12-23T00:01:37+00:00"
     }
   ]
 }
